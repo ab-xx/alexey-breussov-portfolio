@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" style="scroll-behavior: smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alexey Breussov Portfolio</title>
+
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <span>Alexey Breussov</span>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-content">
+      <section
+        id="hero"
+        style="text-align: center; border-bottom: none; padding-top: 3rem"
+      >
+        <h1 style="font-size: 2.5rem; margin-bottom: 0">
+          Automotive repair | Metal fabrication | Web design
+        </h1>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          Hello! Welcome to my portfolio page! My name is Alexey Breussov I'm 25
+          years old and an international student at University of Montana with a
+          major in Diesel Technology. I was born and raised in Kazkahstan, but
+          had experience living in Russia and United Kingdom. Automotive repair
+          is my passion and I really enjoy repairing & assembling things. I
+          emphasize logical approach in my work and enjoy learning useful
+          skills.
+        </p>
+      </section>
+
+      <section id="resume">
+        <h2>My Resume</h2>
+
+        <h3>Education</h3>
+        <p>
+          <strong>A.S. Diesel Technology</strong>, University of Montana, USA<br />
+          - January 2025 - present
+        </p>
+
+        <p>
+          <strong>B.A. Business Management & Japanese</strong>, University of
+          Manchester, UK<br />
+          - September 2019 - March 2020 (unfinished)
+        </p>
+
+        <p>
+          <strong>A-Level (Business, History, Sociology)</strong>, MPW
+          Cambridge, UK<br />
+          - September 2017 - May 2019
+        </p>
+
+        <h3 style="margin-top: 2rem">Work Experience</h3>
+        <p>
+          <strong>Marketing Manager</strong> - Dalex Development, Almaty,
+          Kazakhstan<br />
+          - April 2020 - August 2022
+        </p>
+
+        <p>
+          <strong>International trade</strong> - self-employed, Almaty,
+          Kazakhstan<br />
+          - August 2022 - September 2024<br />
+          - Trade of consumer goods with Finland and Russia
+        </p>
+
+        <h3 style="margin-top: 2rem">My Skills</h3>
+        <ul class="skills-list">
+          <li>English & Russian Language proficiency</li>
+          <li>Great work ethic, performance-oriented</li>
+          <li>Automotive repair, welding & machining skills</li>
+          <li>Web Design skills (HTML, CSS, JavaScript - basics)</li>
+          <li>OSHA certified training</li>
+        </ul>
+      </section>
+
+      <section id="courses">
+        <h2>Taken Courses</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Course Name</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Engine Fundamnetals & Service</td>
+              <td>
+                Complete diesel engine disassembly and reassembly, parts
+                inspection and replacement.
+              </td>
+            </tr>
+            <tr>
+              <td>Power trains, steering, suspension</td>
+              <td>
+                Fluid inspection, Heavy-Duty Transmissions rebuild, differential
+                rebuild, basics of driveshafts and axles, suspension inspection
+                and repair.
+              </td>
+            </tr>
+            <tr>
+              <td>Electrical Systems</td>
+              <td>
+                Electrical systems fundamentals, Ohm's Law, battery diagnostics,
+                wiring diagrams, alternator and starter motor refurbish
+                procedures.
+              </td>
+            </tr>
+            <tr>
+              <td>Air Brake systems, Hydraulics</td>
+              <td>
+                Semi-truck air brakes system inspection & repair, fundamentals
+                of hydraulics in heavy machinery.
+              </td>
+            </tr>
+            <tr>
+              <td>Welding and Machining</td>
+              <td>
+                Welding techniques, machining fundamentals, and precision work
+                on automotive components.
+              </td>
+            </tr>
+            <tr>
+              <td>Web Design</td>
+              <td>
+                Basics of web design (website creation), HTML, CSS, simple
+                Javascript.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+          <article>
+            <button type="button" class="project-card" data-index="0">
+              <img
+                src="pictures/truck.jpg"
+                alt="1998 Ram 2500"
+                class="card-image"
+              />
+              <span class="category-chip">Auto Service</span>
+              <h3 class="card-title">Old Truck repair</h3>
+              <p>
+                Check engine light, severe front suspension wear, non
+                functioning wipers.
+              </p>
+            </button>
+          </article>
+
+          <article>
+            <button type="button" class="project-card" data-index="1">
+              <img
+                src="pictures/injecp2.jpg"
+                alt="Trailer Wiring"
+                class="card-image"
+              />
+              <span class="category-chip">Metal Fabrication</span>
+              <h3 class="card-title">Fuel injector port adapter</h3>
+              <p>Fabricated adapter to diagnose cylinder pressure.</p>
+            </button>
+          </article>
+
+          <article>
+            <button type="button" class="project-card" data-index="2">
+              <img src="pictures/code.jpg" alt="Brakes" class="card-image" />
+              <span class="category-chip">Web Design</span>
+              <h3 class="card-title">Website creation</h3>
+              <p>Designed a website using HTML, CSS & Javascript.</p>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" style="text-align: center; border-bottom: none">
+        <h2>Contact Me</h2>
+        <div class="contact-container">
+          <a href="mailto:your-email@example.com" class="contact-btn"
+            >SEND AN EMAIL</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <dialog id="project-modal">
+      <div class="modal-content">
+        <h2 id="modal-title">Project Title</h2>
+        <p id="modal-details">Project details go here...</p>
+        <div class="modal-actions">
+          <a id="modal-link" href="#" target="_blank">View Project</a>
+          <button type="button" id="modal-close">Close</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./scripts/modal.js"></script>
+  </body>
+</html>
